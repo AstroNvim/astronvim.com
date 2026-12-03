@@ -28,6 +28,7 @@
     "prettier-plugin-astro": "^0.14.1",
     "prettier-plugin-tailwindcss": "^0.7.2",
     "sharp": "^0.34.5",
+    "swetrix": "^4.8.0",
     "tailwindcss": "^4.2.2",
     "tailwindcss-fluid-type": "github:davidhellmann/tailwindcss-fluid-type#next",
     "tiny-invariant": "^1.3.3"

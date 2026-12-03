@@ -19,5 +19,20 @@ const { title = "AstroNvim" } = Astro.props;
   >
     <slot />
     <Footer />
+    <script>
+      import * as Swetrix from "swetrix";
+
+      Swetrix.init("McSBzkggNJws", {
+        apiURL: "https://analytics.mehalter.com/backend/v1/log",
+      });
+      Swetrix.trackViews();
+    </script>
+    <noscript>
+      <img
+        src="https://analytics.mehalter.com/backend/log/noscript?pid=McSBzkggNJws"
+        alt=""
+        referrerpolicy="no-referrer-when-downgrade"
+      />
+    </noscript>
   </body>
 </html>
